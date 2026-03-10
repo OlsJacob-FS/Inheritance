@@ -12,3 +12,4 @@
 /Users/jakeo/Documents/Inheritance/obj/Debug/net10.0/Inheritance.pdb
 /Users/jakeo/Documents/Inheritance/obj/Debug/net10.0/Inheritance.genruntimeconfig.cache
 /Users/jakeo/Documents/Inheritance/obj/Debug/net10.0/ref/Inheritance.dll
+/Users/jakeo/Documents/Inheritance/obj/Debug/net10.0/Inheritance.sourcelink.json
